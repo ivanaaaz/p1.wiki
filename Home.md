@@ -12,3 +12,6 @@ Make up customers management.
 Technology:
 Next.js, React, Tailwind. https://tailwindcss.com/
 
+Deployment:
+Vercel
+
